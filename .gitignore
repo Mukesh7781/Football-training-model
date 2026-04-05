@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+soccer_env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.npy
+*.h5
+# Dataset (videos)
+dataset_video/
+*.avi
